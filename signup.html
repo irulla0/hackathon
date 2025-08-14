@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Cinemas - Sign Up</title>
+    <link rel="stylesheet" href="styles/qacinemas.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Navigation -->
+        <nav class="navbar sticky-top">
+            <a class="navbar-brand" href="home.html">QA</a>
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+                <li class="nav-item active"><a class="nav-link" href="signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+
+        <!-- Banner -->
+        <img src="assets/signup.jpg" alt="Banner" class="bann">
+
+        <!-- Sign up form -->
+        <form>
+            <label>Title *</label>
+            <select name="title" required>
+                <option>Mr</option>
+                <option>Mrs</option>
+                <option>Miss</option>
+            </select><br><br>
+
+            <label>First Name *</label>
+            <input type="text" name="firstName" required><br><br>
+
+            <label>Last Name *</label>
+            <input type="text" name="lastName" required><br><br>
+
+            <label>Email *</label>
+            <input type="email" name="email" required><br><br>
+
+            <label>Date of Birth</label>
+            <input type="date" name="dob"><br><br>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone"><br><br>
+
+            <label>Gender</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <br><br>
+
+            <button type="submit">Sign me up!</button>
+        </form>
+
+        <!-- Footer -->
+        <footer class="container">
+            <p id="footer-txt" class="text-muted">Copyright QA Cinemas 2018</p>
+        </footer>
+    </div>
+</body>
+</html>
